@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Mark } from "@/components/mark";
 import { ReadingProgress } from "@/components/reading-progress";
-import { HILLMADE_HREF, navItems } from "@/lib/site";
+import { navItems } from "@/lib/site";
 
 const subscribeToHydration = () => () => {};
 const clientSnapshot = () => true;
@@ -74,9 +74,7 @@ export function SiteFooter() {
   return (
     <footer className="floor">
       <div className="floor-inner">
-        <p>
-          © Hexakin · Built in the open by <a href={HILLMADE_HREF}>Hillmade</a>
-        </p>
+        <p>© Hexakin</p>
       </div>
     </footer>
   );
