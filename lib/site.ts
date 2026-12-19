@@ -4,7 +4,6 @@ export const SITE_NAME = "Hexakin";
 export const SITE_TITLE = "Hexakin";
 export const SITE_META = "Games writing from Hexakin. Building on the side.";
 export const MUSIC_HREF = "https://music.hexakin.com";
-export const HILLMADE_HREF = "https://hillmade.uk";
 export const GROKBOT_HREF = "https://grokbot.studio";
 export const NOTION_EXPORT_HREF = "https://notion.hexakin.com";
 export const DISCORD_LOG_VIEWER_HREF = "https://logs.hexakin.com";
